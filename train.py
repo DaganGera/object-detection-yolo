@@ -20,9 +20,7 @@ for index in indexes:
     x2 = int(data_frame['xmax'][index])
     y2 = int(data_frame['ymax'][index ])
 
-    # Find label name
     label = data_frame['name'][index ]
-    # Find confidance score of the model
     conf = data_frame['confidence'][index]
     text = label + ' ' + str(conf.round(decimals= 2))
 
